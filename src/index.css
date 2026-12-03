@@ -1,0 +1,134 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #eff4ff;
+  background: #0b1220;
+  font-synthesis: none;
+  line-height: 1.6;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+button,
+input {
+  font: inherit;
+}
+.page {
+  max-width: 1000px;
+  margin: auto;
+  padding: 64px 24px;
+}
+.header {
+  margin-bottom: 32px;
+}
+.label,
+.tag {
+  color: #8fc4ff;
+  font-size: 0.9rem;
+}
+h1 {
+  font-size: clamp(2rem, 6vw, 3.25rem);
+  line-height: 1.1;
+  margin: 12px 0 20px;
+}
+h2,
+h3 {
+  margin: 0;
+}
+p {
+  color: #b5c2d8;
+}
+.search {
+  padding: 24px;
+  background: #131f32;
+  border: 1px solid #30435e;
+  border-radius: 12px;
+}
+.search label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #49617e;
+  border-radius: 6px;
+  background: #0b1220;
+  color: #fff;
+}
+input::placeholder {
+  color: #a2b2cb;
+}
+input:focus-visible {
+  outline: 3px solid #79b8ff;
+  outline-offset: 3px;
+}
+.query {
+  margin-bottom: 0;
+  overflow-wrap: anywhere;
+}
+.query strong {
+  color: #fff;
+}
+.heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 32px 0 16px;
+}
+.heading p {
+  margin: 0;
+}
+.results {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.card {
+  padding: 24px;
+  background: #131f32;
+  border: 1px solid #30435e;
+  border-radius: 10px;
+}
+.card h3 {
+  font-size: 1.15rem;
+  margin-top: 12px;
+}
+.card p {
+  margin-bottom: 0;
+}
+.empty {
+  padding: 32px;
+  border: 1px dashed #49617e;
+  border-radius: 10px;
+  text-align: center;
+}
+
+@media (max-width: 750px) {
+  .results {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 500px) {
+  .page {
+    padding: 32px 18px;
+  }
+  .results {
+    grid-template-columns: 1fr;
+  }
+  .search,
+  .card {
+    padding: 20px;
+  }
+}
